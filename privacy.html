@@ -40,7 +40,7 @@ h1{font-size:1.7rem}h2{font-size:1.2rem;margin-top:2rem}
 
 <h2>5. Permisos del dispositivo</h2>
 <ul>
-<li><b>Notificaciones:</b> para avisarte de mensajes nuevos. El aviso no muestra el contenido del mensaje, pero puede mostrar quién te escribió.</li>
+<li><b>Notificaciones:</b> para avisarte de mensajes nuevos. El aviso de un mensaje nuevo es genérico ("Nuevo mensaje cifrado") y no muestra el contenido ni quién lo envió. Los avisos de solicitudes de contacto pueden mostrar el nombre de quien te invita.</li>
 <li><b>Cámara y micrófono:</b> solo cuando tú los usas (fotos y notas de voz).</li>
 <li><b>Fotos y archivos:</b> solo para elegir una imagen que quieras enviar o usar como foto de perfil.</li>
 </ul>
@@ -53,7 +53,7 @@ h1{font-size:1.7rem}h2{font-size:1.2rem;margin-top:2rem}
 <ul>
 <li><b>Supabase:</b> aloja la base de datos, la autenticación y el almacenamiento de la foto de perfil. Los servidores están en la región del este de Estados Unidos (us-east-1).</li>
 <li><b>Firebase Cloud Messaging (Google):</b> entrega las notificaciones. Google recibe el token del dispositivo, pero no el contenido de tus mensajes.</li>
-<li><b>Snapp:</b> plataforma con la que se desarrolla la app y que también gestiona el registro de tu dispositivo para notificaciones. Recibe el token del dispositivo, tu identificador de usuario, el tipo de teléfono y los datos del aviso (por ejemplo, quién te escribió), pero no el contenido de tus mensajes.</li>
+<li><b>Snapp:</b> plataforma con la que se desarrolla la app y que también gestiona el registro de tu dispositivo para notificaciones. Recibe el token del dispositivo, tu identificador de usuario y el tipo de teléfono, y entrega los avisos de solicitudes de contacto (con el nombre de quien te invita) y de nuevos inicios de sesión. No recibe el contenido de tus mensajes ni los avisos de mensajes nuevos, que se envían desde nuestro propio servidor.</li>
 </ul>
 <p>Estos proveedores pueden tratar tus datos fuera de México, incluido Estados Unidos. No vendemos tus datos ni los usamos para publicidad. Fuera de estos proveedores no transferimos tus datos, salvo requerimiento de una autoridad competente.</p>
 
